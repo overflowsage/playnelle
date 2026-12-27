@@ -2,6 +2,7 @@
 const $ = q => document.querySelector(q);
 const el = (tag, kind, text) => { const e = document.createElement(tag); if (kind) e.className = kind; if (text) e.textContent = text; return e; };
 const link = (href, text, kind) => { const a = el('a', kind, text); a.href = href; return a; };
+if (!document.documentElement.dataset.sign) $('.toy').classList.add('flat');
 fetch('apps.json').then(r => r.json()).then(apps => {
   if (!apps.length) return;
   for (const a of apps) {
