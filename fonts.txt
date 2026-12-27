@@ -1,6 +1,6 @@
 Unbounded: Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
 Figtree: Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
-The bead toy uses three.js, MIT licence, Copyright 2010-2026 three.js authors.
+The start page uses three.js, MIT licence, Copyright 2010-2026 three.js authors.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
